@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws Haven - Pet Adoption Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.pexels.com/photos/1304732/pexels-photo-1304732.jpeg?_gl=1*7nxrm3*_ga*MTU3NTYwOTkwMi4xNzUyMzA2NzU0*_ga_8JE65Q40S6*czE3NTQ1NzkyNzgkbzYkZzEkdDE3NTQ1Nzk3OTgkajEwJGwwJGgw') no-repeat center center;
+            background-size: cover;
+            height: 80vh;
+            
+        }
+        
+        .pet-card {
+            transition: all 0.3s ease;
+        }
+        
+        .pet-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .adopt-btn {
+            background-color: #5e3a7e;
+            transition: all 0.3s ease;
+        }
+        
+        .adopt-btn:hover {
+            background-color: #452c5a;
+        }
+        
+        .category-chip {
+            transition: all 0.2s ease;
+        }
+        
+        .category-chip:hover {
+            background-color: #e9d8fd;
+        }
+        
+        .category-chip.active {
+            background-color: #5e3a7e;
+            color: white;
+        }
+        
+        /* Custom scrollbar for pet gallery */
+       
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img src="https://placehold.co/50x50" alt="Small logo of Paws Haven featuring a stylized dog and cat silhouette" class="h-8 w-8">
+                        <span class="ml-2 text-xl font-bold text-purple-800">Paws Haven</span>
+                    </div>
+                   
+                </div>
+                <div class="hidden sm:ml-6 sm:flex sm:items-center">
+                    <button class="bg-purple-800 hover:bg-purple-700 text-white px-4 py-2 rounded-md text-sm font-medium transition duration-300">Donate</button>
+                </div>
+                <div class="-mr-2 flex items-center sm:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-purple-500" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-button">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section flex items-center justify-center text-center text-white">
+        <div class="px-4 sm:px-6 lg:px-8">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">Find Your Perfect Pet Companion</h1>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">Over 200 loving animals waiting for their forever homes at Paws Haven Adoption Center.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#pets" class="bg-purple-800 hover:bg-purple-700 text-white px-8 py-3 rounded-full text-lg font-medium transition duration-300">Browse Pets</a>
+                <a href="#services" class="bg-white hover:bg-gray-100 text-purple-800 px-8 py-3 rounded-full text-lg font-medium transition duration-300">Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adoption Process -->
+     <section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Our Simple Adoption Process</h2>
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <!-- Steps Loop -->
+      <div class="text-center" >
+        <div class="bg-purple-100 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+          <span class="text-purple-800 text-2xl font-bold">1</span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2 text-gray-800">Browse Pets</h3>
+        <p class="text-gray-600">View our available pets online or visit our center.</p>
+      </div>
+      <div class="text-center">
+        <div class="bg-purple-100 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+          <span class="text-purple-800 text-2xl font-bold">2</span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2 text-gray-800">Meet & Greet</h3>
+        <p class="text-gray-600">Schedule a visit to meet your potential new family member.</p>
+      </div>
+      <div class="text-center">
+        <div class="bg-purple-100 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+          <span class="text-purple-800 text-2xl font-bold">3</span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2 text-gray-800">Application</h3>
+        <p class="text-gray-600">Complete our simple adoption application form.</p>
+      </div>
+      <div class="text-center">
+        <div class="bg-purple-100 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+          <span class="text-purple-800 text-2xl font-bold">4</span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2 text-gray-800">Take Home</h3>
+        <p class="text-gray-600">Welcome your new pet with all necessary vet records.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+    
+
+    <!-- Pets Gallery -->
+    <section id="pets" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-6 text-gray-800">Featured Pets</h2>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12">These wonderful companions are looking for loving homes. Click on any pet to learn more about them.</p>
+            
+            <!-- Category Filters -->
+            <div class="flex flex-wrap justify-center gap-3 mb-10">
+                <button class="category-chip active px-4 py-2 rounded-full bg-purple-800 text-white">All Pets</button>
+                <button class="category-chip px-4 py-2 rounded-full bg-white border border-purple-800 text-purple-800">Dogs</button>
+                <button class="category-chip px-4 py-2 rounded-full bg-white border border-purple-800 text-purple-800">Cats</button>
+                <button class="category-chip px-4 py-2 rounded-full bg-white border border-purple-800 text-purple-800">Small Animals</button>
+                <button class="category-chip px-4 py-2 rounded-full bg-white border border-purple-800 text-purple-800">Birds</button>
+            </div>
+            
+          
+
+    <!-- Pets Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+      <!-- Pet Cards -->
+      <div class="bg-white rounded-lg overflow-hidden shadow-md cursor-pointer" onclick="showPetModal('Max', 'Dog', 'Golden Retriever', '3 years', 'Male', 'Friendly, playful, loves water', 'https://placehold.co/600x400')">
+        <img src="pexels-helenalopes-5268300.jpg" alt="Golden retriever named Max" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold text-gray-800">Max</h3>
+            <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-xs font-semibold">Adoption Ready</span>
+          </div>
+          <p class="text-gray-600">Golden Retriever • 3 years • Male</p>
+          <p class="text-gray-700 mb-4 line-clamp-2">Friendly and playful golden retriever who loves swimming and fetch.</p>
+          <button class="w-full text-white bg-purple-800 py-2 px-4 rounded-md font-medium">Meet Max</button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg overflow-hidden shadow-md cursor-pointer" onclick="showPetModal('Luna', 'Cat', 'Siamese Mix', '2 years', 'Female', 'Gentle, affectionate, loves lap time', 'https://placehold.co/600x400')">
+        <img src="pexels-kowalievska-1416803.jpg" alt="Siamese mix cat named Luna" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold text-gray-800">Luna</h3>
+            <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-xs font-semibold">Adoption Ready</span>
+          </div>
+          <p class="text-gray-600">Siamese Mix • 2 years • Female</p>
+          <p class="text-gray-700 mb-4 line-clamp-2">Gentle and affectionate cat who loves cuddles and sunny spots.</p>
+          <button class="w-full text-white bg-purple-800 py-2 px-4 rounded-md font-medium">Meet Luna</button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg overflow-hidden shadow-md cursor-pointer" onclick="showPetModal('Rocky', 'Dog', 'Labrador Mix', '5 years', 'Male', 'Loyal, protective, great with kids', 'https://placehold.co/600x400')">
+        <img src="pexels-vikeph-13618533.jpg" alt="Labrador mix dog named Rocky" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold text-gray-800">Rocky</h3>
+            <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-xs font-semibold">Adoption Ready</span>
+          </div>
+          <p class="text-gray-600">Labrador Mix • 5 years • Male</p>
+          <p class="text-gray-700 mb-4 line-clamp-2">Loyal companion who's great with kids and loves long walks.</p>
+          <button class="w-full text-white bg-purple-800 py-2 px-4 rounded-md font-medium">Meet Rocky</button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg overflow-hidden shadow-md cursor-pointer" onclick="showPetModal('Oliver', 'Cat', 'Domestic Shorthair', '1 year', 'Male', 'Playful, curious, loves toys', 'https://placehold.co/600x400')">
+        <img src="pexels-ozrenildo-979278.jpg" alt="Domestic shorthair kitten Oliver" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold text-gray-800">Oliver</h3>
+            <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-xs font-semibold">Adoption Ready</span>
+          </div>
+          <p class="text-gray-600">Domestic Shorthair • 1 year • Male</p>
+          <p class="text-gray-700 mb-4 line-clamp-2">Energetic young cat who loves to play and explore.</p>
+          <button class="w-full text-white bg-purple-800 py-2 px-4 rounded-md font-medium">Meet Oliver</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+                
+               
+        </div>
+         <div class="text-center mt-10">
+                <button class="bg-purple-800 hover:bg-purple-700 text-white px-8 py-3 rounded-full text-lg font-medium transition duration-300">View All Available Pets</button>
+                </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8">
+                <div class="lg:col-span-5">
+                    <img src="pexels-mikhail-nilov-7474466.jpg" alt="Happy volunteers at Paws Haven playing with dogs and cats in our facility" class="w-full rounded-lg shadow-lg">
+                </div>
+                <div class="mt-10 lg:mt-0 lg:col-span-7 lg:pl-8">
+                    <h2 class="text-3xl font-bold mb-6 text-gray-800">About Paws Haven</h2>
+                    <p class="text-gray-600 mb-6">Founded in 2010, Paws Haven is a non-profit organization dedicated to rescuing, rehabilitating, and rehoming abandoned and neglected animals. Our state-of-the-art facility provides a safe haven for pets while they await their forever homes.</p>
+                    <p class="text-gray-600 mb-6">We believe every animal deserves love, care, and a second chance. Our team of dedicated veterinarians, trainers, and volunteers work tirelessly to ensure each pet receives the attention they need to thrive.</p>
+                    <div class="grid grid-cols-2 gap-6 mt-8">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-purple-100 rounded-full p-3">
+                                <svg class="h-6 w-6 text-purple-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </div>
+                            <div class="ml-3">
+                                <h3 class="text-lg font-medium text-gray-800">12,000+ Pets Adopted</h3>
+                                <p class="mt-1 text-gray-600">Successful adoptions since our founding</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-purple-100 rounded-full p-3">
+                                <svg class="h-6 w-6 text-purple-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </div>
+                            <div class="ml-3">
+                                <h3 class="text-lg font-medium text-gray-800">24/7 Care</h3>
+                                <p class="mt-1 text-gray-600">Professional staff available around the clock</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-purple-100 rounded-full p-3">
+                                <svg class="h-6 w-6 text-purple-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                                </svg>
+                            </div>
+                            <div class="ml-3">
+                                <h3 class="text-lg font-medium text-gray-800">200+ Volunteers</h3>
+                                <p class="mt-1 text-gray-600">Compassionate community supporting our mission</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-purple-100 rounded-full p-3">
+                                <svg class="h-6 w-6 text-purple-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                                </svg>
+                            </div>
+                            <div class="ml-3">
+                                <h3 class="text-lg font-medium text-gray-800">5,000 sq ft Facility</h3>
+                                <p class="mt-1 text-gray-600">Modern, clean environment for our animals</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+
+    
+
+   
